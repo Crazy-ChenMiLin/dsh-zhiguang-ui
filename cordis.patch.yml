@@ -9,6 +9,9 @@
   disabled: true
 - id: ui-settings-models
   disabled: true
+# Account notifications depend on account settings in DSH's Web client.
+- id: ui-account-notifications
+  disabled: true
 - id: ui-settings-account
   disabled: true
 - id: ui-settings-shell
