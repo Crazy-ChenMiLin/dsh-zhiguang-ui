@@ -16,11 +16,7 @@
   disabled: true
 - id: ui-settings-shell
   disabled: true
-- id: ui-settings-plugins
-  disabled: true
-# Keep ui-plugin-manager available so anyone can disable or uninstall this bundle.
-- id: ui-settings-plugin-inventory
-  disabled: true
+# Keep the Plugin Manager available so anyone can disable or uninstall this bundle.
 - id: entry-customization
   disabled: true
 - id: ui-schedule
@@ -31,8 +27,7 @@
   disabled: true
 - id: ui-agent-preset
   disabled: true
-- id: ui-trajectory
-  disabled: true
+# Keep trajectory loaded: the native attachment client declares it as a dependency.
 - id: ui-settings-session-log
   disabled: true
 - id: ui-settings-agent-loop
